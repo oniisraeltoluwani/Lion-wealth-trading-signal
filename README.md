@@ -25,7 +25,7 @@ Get premium signal
 
   <br><br>
 
-  <a href=https://affiliate.iqoption.net/redir/?aff=818256&aff_model=revenue&afftrack=>
+  =https://affiliate.iqoption.net/redir/?aff=818256&aff_model=revenue&afftrack=>
     <button style="padding:15px; font-size:18px;">
       ✅ Register on IQ Option
     </button>
