@@ -1,9 +1,7 @@
-# Lion-wealth-trading-signal
-Get premium signal 
 <!DOCTYPE html>
 <html>
 <head>
-  Free VIP Trading Signals
+  <title>Free VIP Trading Signals</title>
 </head>
 <body style="text-align:center; font-family:sans-serif;">
 
@@ -17,7 +15,7 @@ Get premium signal
 
   <h3>⚠️ Limited Access (Serious People Only)</h3>
 
-  <a href="YOUR_TELEGRAM_LINK">
+  <a href=https://t.me/+svt92rzYF9Y3MzI8>
     <button style="padding:15px; font-size:18px;">
       👉 Join Free VIP Group
     </button>
@@ -25,7 +23,7 @@ Get premium signal
 
   <br><br>
 
-  =https://affiliate.iqoption.net/redir/?aff=818256&aff_model=revenue&afftrack=>
+  <a href=https://affiliate.iqoption.net/redir/?aff=818256&aff_model=revenue&afftrack=>
     <button style="padding:15px; font-size:18px;">
       ✅ Register on IQ Option
     </button>
