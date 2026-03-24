@@ -3,7 +3,7 @@ Get premium signal
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Free VIP Trading Signals</title>
+  Free VIP Trading Signals
 </head>
 <body style="text-align:center; font-family:sans-serif;">
 
