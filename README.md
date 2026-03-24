@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  Free VIP Trading Signals
+  <title>Free VIP Trading Signals</title>
 </head>
 <body style="text-align:center; font-family:sans-serif;">
 
